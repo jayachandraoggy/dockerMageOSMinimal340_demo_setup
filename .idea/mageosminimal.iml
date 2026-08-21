@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="WEB_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/src/app/code" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/app/code/Magento" isTestSource="false" packagePrefix="Magento\" />
+      <sourceFolder url="file://$MODULE_DIR$/src/dev/build/publication/sanity/Magento/Tools/Sanity" isTestSource="true" packagePrefix="Magento\Tools\Sanity\" />
+      <sourceFolder url="file://$MODULE_DIR$/src/dev/tests" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/dev/tests/static/framework/Magento/PhpStan" isTestSource="true" packagePrefix="Magento\PhpStan\" />
+      <sourceFolder url="file://$MODULE_DIR$/src/dev/tests/static/framework/Magento/Sniffs" isTestSource="true" packagePrefix="Magento\Sniffs\" />
+      <sourceFolder url="file://$MODULE_DIR$/src/dev/tests/static/framework/Magento/TestFramework/Inspection" isTestSource="true" packagePrefix="Magento\TestFramework\Inspection\" />
+      <sourceFolder url="file://$MODULE_DIR$/src/dev/tests/static/framework/Magento/TestFramework/Utility" isTestSource="true" packagePrefix="Magento\TestFramework\Utility\" />
+      <sourceFolder url="file://$MODULE_DIR$/src/dev/tools/Magento/Tools" isTestSource="true" packagePrefix="Magento\Tools\" />
+      <sourceFolder url="file://$MODULE_DIR$/src/generated/code" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/lib/internal/Magento/Framework" isTestSource="false" packagePrefix="Magento\Framework\" />
+      <sourceFolder url="file://$MODULE_DIR$/src/setup/src/MageOS/Installer" isTestSource="false" packagePrefix="MageOS\Installer\" />
+      <sourceFolder url="file://$MODULE_DIR$/src/setup/src/Magento/Setup" isTestSource="false" packagePrefix="Magento\Setup\" />
+      <sourceFolder url="file://$MODULE_DIR$/src/setup/src/Magento/Setup/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/setup/tests" isTestSource="true" packagePrefix="MageOS\Installer\Test\" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Acl/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Api/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/App/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Archive/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Async/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Authorization/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Autoload/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Backup/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Cache/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Code/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Component/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Composer/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Config/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Console/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Controller/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Convert/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Crontab/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Css/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/DB/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Data/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/DataObject/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Encryption/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/EntityManager/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Event/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Exception/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/File/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Filesystem/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Filter/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/GraphQl/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/HTTP/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Image/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Indexer/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Interception/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Json/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Jwt/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Locale/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Lock/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Logger/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Mail/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Math/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Measure/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Message/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Model/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Module/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Mview/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Notification/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Oauth/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/ObjectManager/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Phrase/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Pricing/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Profiler/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Reflection/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/RequireJs/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Search/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Serialize/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Session/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Setup/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Shell/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Simplexml/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Stdlib/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/TestFramework/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Translate/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Unserialize/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Url/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Validator/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/View/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Webapi/Test" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework/Xml/Test" isTestSource="true" />
+      <excludeFolder url="file://$MODULE_DIR$/src/dev" />
+      <excludeFolder url="file://$MODULE_DIR$/src/lib" />
+      <excludeFolder url="file://$MODULE_DIR$/src/pub" />
+      <excludeFolder url="file://$MODULE_DIR$/src/setup" />
+      <excludeFolder url="file://$MODULE_DIR$/src/var" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/allure-framework" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/aws" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/behat" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/bin" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/brick" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/clue" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/codeception" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/colinmollenhour" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/composer" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/csharpru" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/dealerdirect" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/dg" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/doctrine" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/egulias" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/elastic/transport" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/elasticsearch/elasticsearch" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/ergebnis" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/evenement" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/ezimuel/guzzlestreams" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/ezimuel/ringphp" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/ezyang" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/fidry" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/friendsofphp" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/guzzlehttp" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/jc" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/justinrainbow" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/laminas" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/league" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/composer" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/composer-dependency-version-audit-plugin" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework-amqp" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework-bulk" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/framework-message-queue" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/magento-coding-standard" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/magento-composer-installer" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/magento2-base" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/magento2-functional-testing-framework" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-admin-notification" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-advanced-search" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-async-config" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-asynchronous-operations" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-authorization" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-aws-s3" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-backend" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-backup" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-bundle" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-cache-invalidate" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-captcha" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-catalog" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-catalog-import-export" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-catalog-inventory" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-catalog-rule" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-catalog-rule-configurable" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-catalog-search" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-catalog-url-rewrite" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-checkout" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-cms" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-cms-url-rewrite" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-config" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-configurable-import-export" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-configurable-product" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-configurable-product-sales" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-contact" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-cookie" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-cron" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-csp" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-currency-symbol" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-customer" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-deploy" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-developer" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-directory" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-downloadable" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-eav" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-elasticsearch" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-email" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-encryption-key" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-gift-message" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-grouped-product" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-import-export" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-indexer" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-integration" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-jwt-framework-adapter" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-jwt-user-token" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-layered-navigation" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-media-gallery-ui-api" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-media-storage" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-message-queue" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-msrp" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-multishipping" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-mysql-mq" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-newsletter" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-open-search" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-order-cancellation" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-order-cancellation-ui" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-page-cache" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-payment" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-product-alert" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-quote" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-quote-bundle-options" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-quote-configurable-options" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-quote-downloadable-links" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-remote-storage" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-reports" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-require-js" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-review" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-rss" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-rule" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-sales" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-sales-rule" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-sales-sequence" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-search" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-security" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-shipping" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-store" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-swatches" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-swatches-layered-navigation" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-tax" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-theme" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-translation" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-ui" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-url-rewrite" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-user" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-variable" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-webapi" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-webapi-async" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-webapi-security" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-widget" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/module-wishlist" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/php-compatibility-fork" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/theme-adminhtml-backend" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/theme-frontend-blank" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/theme-frontend-luma" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/zend-cache" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/zend-db" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/zend-exception" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/zend-loader" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/zend-log" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/zend-memory" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mage-os/zend-pdf" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/marc-mabe" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/monolog" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mtdowling" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/mustache" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/myclabs" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/nikic" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/open-telemetry/api" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/open-telemetry/context" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/opensearch-project/opensearch-php" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/paragonie" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/pdepend" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/pelago" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/phar-io" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/php-amqplib" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/php-db" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/php-http/discovery" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/php-http/httplug" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/php-http/promise" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/php-webdriver" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/phpcsstandards" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/phpmd" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/phpseclib" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/phpstan" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/phpunit" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/predis" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/psr" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/psy" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/ralouphie" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/ramsey" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/react" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/rector" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/sabberworm" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/sebastian" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/seld" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/spomky-labs" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/squizlabs" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/staabm" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/stomp-php" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/symfony" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/tedivm" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/thecodingmachine" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/theseer" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/tubalmartin" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/web-token" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/webimpress" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/webonyx" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/weew" />
+      <excludeFolder url="file://$MODULE_DIR$/src/vendor/wikimedia" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

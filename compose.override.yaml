@@ -1,0 +1,30 @@
+# Disables OpenSearch and removes startup dependency on search backend.
+services:
+  opensearch:
+    profiles: ["disabled"]
+
+  app:
+    extra_hosts:
+      - "host.docker.internal:172.17.0.1"
+
+  phpfpm:
+    extra_hosts:
+      - "host.docker.internal:172.17.0.1"
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+
+  phpfpm-xdebug:
+    extra_hosts:
+      - "host.docker.internal:172.17.0.1"
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy

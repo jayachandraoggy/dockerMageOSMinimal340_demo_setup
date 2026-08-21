@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="609fc8f3-f8f1-4325-a9a9-0fbe21453bac" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.vscode/launch.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Makefile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/analyse" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/bash" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/blackfire" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/cache-clean" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/check-dependencies" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/cli" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/clinotty" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/cliq" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/composer" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/configure-linux" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/copyfromcontainer" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/copytocontainer" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/create-user" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/cron" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/debug-cli" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/deploy" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/detect-versions" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/dev-test-run" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/dev-urn-catalog-generate" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/devconsole" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/docker-compose" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/docker-start" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/docker-stats" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/download" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/ece-patches" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/fixowns" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/fixperms" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/grunt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/init" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/install-php-extensions" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/magento" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/magento-version" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/mftf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/mysql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/mysqldump" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/n98-magerun2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/node" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/npm" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/phpcbf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/phpcs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/phpcs-json-report" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/pwa-studio" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/redis" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/remove" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/removeall" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/removenetwork" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/removevolumes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/restart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/root" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/rootnotty" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/setup" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/setup-composer-auth" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/setup-domain" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/setup-grunt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/setup-install" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/setup-integration-tests" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/setup-nginx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/setup-pwa-studio" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/setup-pwa-studio-sampledata" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/setup-ssl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/setup-ssl-ca" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/spx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/start" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/status" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/stop" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/stopall" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/test/unit" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/test/unit-coverage" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/test/unit-xdebug" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/update" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bin/xdebug" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/compose.dev-linux.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/compose.dev-ssh.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/compose.dev.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/compose.healthcheck.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/compose.override.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/compose.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/env/blackfire.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/env/cloudflare.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/env/db.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/env/elasticsearch.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/env/magento.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/env/opensearch.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/env/phpfpm-xdebug.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/env/phpfpm.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/env/rabbitmq.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/env/redis.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/versions.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lib/versions.tsv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rootCA.pem" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/template/dev/tests/integration/etc/install-config-mysql.php.2.3.dist" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/template/dev/tests/integration/etc/install-config-mysql.php.2.4.dist" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings" synchronizationState="SYNCHRONIZE">
+    <pharConfigPath>$PROJECT_DIR$/src/composer.json</pharConfigPath>
+    <execution>
+      <execution>
+        <execution>
+          <execution>
+            <execution>
+              <execution />
+            </execution>
+          </execution>
+        </execution>
+      </execution>
+    </execution>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="10279" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="/usr/bin/php">
+    <include_path>
+      <path value="$PROJECT_DIR$/src/vendor/phpmd/phpmd" />
+      <path value="$PROJECT_DIR$/src/vendor/tedivm/jshrink" />
+      <path value="$PROJECT_DIR$/src/vendor/phpstan/phpstan" />
+      <path value="$PROJECT_DIR$/src/vendor/pelago/emogrifier" />
+      <path value="$PROJECT_DIR$/src/vendor/spomky-labs/pki-framework" />
+      <path value="$PROJECT_DIR$/src/vendor/spomky-labs/otphp" />
+      <path value="$PROJECT_DIR$/src/vendor/open-telemetry/api" />
+      <path value="$PROJECT_DIR$/src/vendor/nikic/php-parser" />
+      <path value="$PROJECT_DIR$/src/vendor/wikimedia/less.php" />
+      <path value="$PROJECT_DIR$/src/vendor/open-telemetry/context" />
+      <path value="$PROJECT_DIR$/src/vendor/elasticsearch/elasticsearch" />
+      <path value="$PROJECT_DIR$/src/vendor/php-webdriver/webdriver" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/options-resolver" />
+      <path value="$PROJECT_DIR$/src/vendor/paragonie/constant_time_encoding" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/service-contracts" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/intl" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/dotenv" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/var-dumper" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/event-dispatcher" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/mailer" />
+      <path value="$PROJECT_DIR$/src/vendor/sabberworm/php-css-parser" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/polyfill-php85" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/http-kernel" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/http-client-contracts" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/css-selector" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/polyfill-php81" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/polyfill-intl-idn" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/console" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/stopwatch" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/polyfill-intl-normalizer" />
+      <path value="$PROJECT_DIR$/src/vendor/paragonie/random_compat" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/polyfill-ctype" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/cache-contracts" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/event-dispatcher-contracts" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/mime" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/polyfill-intl-grapheme" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/http-foundation" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/cache" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/filesystem" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/deprecation-contracts" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/finder" />
+      <path value="$PROJECT_DIR$/src/vendor/phar-io/manifest" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/polyfill-php80" />
+      <path value="$PROJECT_DIR$/src/vendor/phar-io/version" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/config" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/var-exporter" />
+      <path value="$PROJECT_DIR$/src/vendor/predis/predis" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/dependency-injection" />
+      <path value="$PROJECT_DIR$/src/vendor/weew/helpers-array" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/error-handler" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/polyfill-mbstring" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/process" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/polyfill-php73" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/polyfill-php84" />
+      <path value="$PROJECT_DIR$/src/vendor/phpseclib/mcrypt_compat" />
+      <path value="$PROJECT_DIR$/src/vendor/squizlabs/php_codesniffer" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/string" />
+      <path value="$PROJECT_DIR$/src/vendor/phpseclib/phpseclib" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/yaml" />
+      <path value="$PROJECT_DIR$/src/vendor/webimpress/safe-writer" />
+      <path value="$PROJECT_DIR$/src/vendor/phpunit/phpunit" />
+      <path value="$PROJECT_DIR$/src/vendor/phpunit/php-text-template" />
+      <path value="$PROJECT_DIR$/src/vendor/phpunit/php-code-coverage" />
+      <path value="$PROJECT_DIR$/src/vendor/phpunit/php-invoker" />
+      <path value="$PROJECT_DIR$/src/vendor/phpunit/php-file-iterator" />
+      <path value="$PROJECT_DIR$/src/vendor/phpunit/php-timer" />
+      <path value="$PROJECT_DIR$/src/vendor/thecodingmachine/safe" />
+      <path value="$PROJECT_DIR$/src/vendor/psy/psysh" />
+      <path value="$PROJECT_DIR$/src/vendor/stomp-php/stomp-php" />
+      <path value="$PROJECT_DIR$/src/vendor/ezimuel/ringphp" />
+      <path value="$PROJECT_DIR$/src/vendor/ezimuel/guzzlestreams" />
+      <path value="$PROJECT_DIR$/src/vendor/php-db/phpdb" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/polyfill-deepclone" />
+      <path value="$PROJECT_DIR$/src/vendor/symfony/polyfill-php82" />
+      <path value="$PROJECT_DIR$/src/vendor/seld/phar-utils" />
+      <path value="$PROJECT_DIR$/src/vendor/seld/signal-handler" />
+      <path value="$PROJECT_DIR$/src/vendor/seld/jsonlint" />
+      <path value="$PROJECT_DIR$/src/vendor/php-http/promise" />
+      <path value="$PROJECT_DIR$/src/vendor/php-http/httplug" />
+      <path value="$PROJECT_DIR$/src/vendor/php-http/discovery" />
+      <path value="$PROJECT_DIR$/src/vendor/mtdowling/jmespath.php" />
+      <path value="$PROJECT_DIR$/src/vendor/phpcsstandards/phpcsutils" />
+      <path value="$PROJECT_DIR$/src/vendor/sebastian/diff" />
+      <path value="$PROJECT_DIR$/src/vendor/sebastian/object-enumerator" />
+      <path value="$PROJECT_DIR$/src/vendor/sebastian/global-state" />
+      <path value="$PROJECT_DIR$/src/vendor/sebastian/type" />
+      <path value="$PROJECT_DIR$/src/vendor/sebastian/lines-of-code" />
+      <path value="$PROJECT_DIR$/src/vendor/sebastian/comparator" />
+      <path value="$PROJECT_DIR$/src/vendor/sebastian/recursion-context" />
+      <path value="$PROJECT_DIR$/src/vendor/sebastian/cli-parser" />
+      <path value="$PROJECT_DIR$/src/vendor/composer" />
+      <path value="$PROJECT_DIR$/src/vendor/aws/aws-crt-php" />
+      <path value="$PROJECT_DIR$/src/vendor/sebastian/complexity" />
+      <path value="$PROJECT_DIR$/src/vendor/sebastian/object-reflector" />
+      <path value="$PROJECT_DIR$/src/vendor/dg/bypass-finals" />
+      <path value="$PROJECT_DIR$/src/vendor/theseer/tokenizer" />
+      <path value="$PROJECT_DIR$/src/vendor/sebastian/environment" />
+      <path value="$PROJECT_DIR$/src/vendor/sebastian/exporter" />
+      <path value="$PROJECT_DIR$/src/vendor/sebastian/version" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-msrp" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-deploy" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-widget" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-directory" />
+      <path value="$PROJECT_DIR$/src/vendor/staabm/side-effects-detector" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/zend-pdf" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-mysql-mq" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/php-compatibility-fork" />
+      <path value="$PROJECT_DIR$/src/vendor/aws/aws-sdk-php" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-shipping" />
+      <path value="$PROJECT_DIR$/src/vendor/php-amqplib/php-amqplib" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-quote" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-indexer" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-translation" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-eav" />
+      <path value="$PROJECT_DIR$/src/vendor/marc-mabe/php-enum" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-jwt-framework-adapter" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-payment" />
+      <path value="$PROJECT_DIR$/src/vendor/elastic/transport" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-jwt-user-token" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-webapi" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-user" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-message-queue" />
+      <path value="$PROJECT_DIR$/src/vendor/rector/rector" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-security" />
+      <path value="$PROJECT_DIR$/src/vendor/league/flysystem" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-variable" />
+      <path value="$PROJECT_DIR$/src/vendor/ezyang/htmlpurifier" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-newsletter" />
+      <path value="$PROJECT_DIR$/src/vendor/fidry/cpu-core-counter" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-order-cancellation" />
+      <path value="$PROJECT_DIR$/src/vendor/brick/math" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/zend-loader" />
+      <path value="$PROJECT_DIR$/src/vendor/brick/varexporter" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-grouped-product" />
+      <path value="$PROJECT_DIR$/src/vendor/tubalmartin/cssmin" />
+      <path value="$PROJECT_DIR$/src/vendor/behat/gherkin" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-rss" />
+      <path value="$PROJECT_DIR$/src/vendor/clue/ndjson-react" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-quote-downloadable-links" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-remote-storage" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-captcha" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-developer" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-config" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/zend-memory" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-validator" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-reports" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-media-gallery-ui-api" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-i18n" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-store" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-open-search" />
+      <path value="$PROJECT_DIR$/src/vendor/egulias/email-validator" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-downloadable" />
+      <path value="$PROJECT_DIR$/src/vendor/league/flysystem-aws-s3-v3" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-wishlist" />
+      <path value="$PROJECT_DIR$/src/vendor/league/mime-type-detection" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/theme-frontend-blank" />
+      <path value="$PROJECT_DIR$/src/vendor/webonyx/graphql-php" />
+      <path value="$PROJECT_DIR$/src/vendor/league/flysystem-local" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-rule" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-loader" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-customer" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-modulemanager" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-sales" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-feed" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-quote-bundle-options" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-servicemanager" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-product-alert" />
+      <path value="$PROJECT_DIR$/src/vendor/mustache/mustache" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-soap" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-require-js" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-elasticsearch" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-translator" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-integration" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-di" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-swatches" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-diactoros" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-url-rewrite" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-session" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-page-cache" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-stdlib" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-sales-sequence" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-recaptcha" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-layered-navigation" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-filter" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-gift-message" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-text" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-theme" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-permissions-acl" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-email" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-code" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/zend-exception" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-eventmanager" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/zend-db" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-catalog" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-multishipping" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-captcha" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-encryption-key" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-catalog-rule" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-order-cancellation-ui" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/zend-cache" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-cache-invalidate" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-server" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-quote-configurable-options" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-http" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-webapi-security" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-uri" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-import-export" />
+      <path value="$PROJECT_DIR$/src/vendor/opensearch-project/opensearch-php" />
+      <path value="$PROJECT_DIR$/src/vendor/laminas/laminas-escaper" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-tax" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-cms-url-rewrite" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/theme-adminhtml-backend" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-backend" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-sales-rule" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-backup" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-catalog-rule-configurable" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-catalog-search" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-bundle" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/framework-bulk" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/composer-dependency-version-audit-plugin" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/framework-message-queue" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-swatches-layered-navigation" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/zend-log" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-configurable-product-sales" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/composer" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-ui" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-review" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-catalog-inventory" />
+      <path value="$PROJECT_DIR$/src/vendor/web-token/jwt-framework" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/theme-frontend-luma" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-catalog-url-rewrite" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-search" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/magento-coding-standard" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-config" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-media-storage" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-webapi-async" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-currency-symbol" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-admin-notification" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-catalog-import-export" />
+      <path value="$PROJECT_DIR$/src/vendor/myclabs/deep-copy" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-cron" />
+      <path value="$PROJECT_DIR$/src/vendor/psr/http-message" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/framework-amqp" />
+      <path value="$PROJECT_DIR$/src/vendor/psr/http-client" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-advanced-search" />
+      <path value="$PROJECT_DIR$/src/vendor/psr/log" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-authorization" />
+      <path value="$PROJECT_DIR$/src/vendor/psr/event-dispatcher" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-checkout" />
+      <path value="$PROJECT_DIR$/src/vendor/psr/http-factory" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-async-config" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-contact" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-configurable-import-export" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-cookie" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-cms" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/magento2-base" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-aws-s3" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/framework" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/magento2-functional-testing-framework" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-asynchronous-operations" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-configurable-product" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/module-csp" />
+      <path value="$PROJECT_DIR$/src/vendor/mage-os/magento-composer-installer" />
+      <path value="$PROJECT_DIR$/src/vendor/psr/clock" />
+      <path value="$PROJECT_DIR$/src/vendor/psr/container" />
+      <path value="$PROJECT_DIR$/src/vendor/psr/cache" />
+      <path value="$PROJECT_DIR$/src/vendor/guzzlehttp/promises" />
+      <path value="$PROJECT_DIR$/src/vendor/guzzlehttp/psr7" />
+      <path value="$PROJECT_DIR$/src/vendor/guzzlehttp/guzzle" />
+      <path value="$PROJECT_DIR$/src/vendor/evenement/evenement" />
+      <path value="$PROJECT_DIR$/src/vendor/ergebnis/agent-detector" />
+      <path value="$PROJECT_DIR$/src/vendor/doctrine/lexer" />
+      <path value="$PROJECT_DIR$/src/vendor/doctrine/annotations" />
+      <path value="$PROJECT_DIR$/src/vendor/csharpru/vault-php" />
+      <path value="$PROJECT_DIR$/src/vendor/friendsofphp/php-cs-fixer" />
+      <path value="$PROJECT_DIR$/src/vendor/dealerdirect/phpcodesniffer-composer-installer" />
+      <path value="$PROJECT_DIR$/src/vendor/codeception/lib-asserts" />
+      <path value="$PROJECT_DIR$/src/vendor/codeception/module-asserts" />
+      <path value="$PROJECT_DIR$/src/vendor/codeception/stub" />
+      <path value="$PROJECT_DIR$/src/vendor/codeception/codeception" />
+      <path value="$PROJECT_DIR$/src/vendor/codeception/module-webdriver" />
+      <path value="$PROJECT_DIR$/src/vendor/codeception/lib-web" />
+      <path value="$PROJECT_DIR$/src/vendor/allure-framework/allure-phpunit" />
+      <path value="$PROJECT_DIR$/src/vendor/allure-framework/allure-php-commons" />
+      <path value="$PROJECT_DIR$/src/vendor/allure-framework/allure-codeception" />
+      <path value="$PROJECT_DIR$/src/vendor/colinmollenhour/cache-backend-redis" />
+      <path value="$PROJECT_DIR$/src/vendor/ramsey/uuid" />
+      <path value="$PROJECT_DIR$/src/vendor/colinmollenhour/php-redis-session-abstract" />
+      <path value="$PROJECT_DIR$/src/vendor/ramsey/collection" />
+      <path value="$PROJECT_DIR$/src/vendor/colinmollenhour/cache-backend-file" />
+      <path value="$PROJECT_DIR$/src/vendor/colinmollenhour/credis" />
+      <path value="$PROJECT_DIR$/src/vendor/justinrainbow/json-schema" />
+      <path value="$PROJECT_DIR$/src/vendor/pdepend/pdepend" />
+      <path value="$PROJECT_DIR$/src/vendor/react/dns" />
+      <path value="$PROJECT_DIR$/src/vendor/react/socket" />
+      <path value="$PROJECT_DIR$/src/vendor/react/event-loop" />
+      <path value="$PROJECT_DIR$/src/vendor/react/child-process" />
+      <path value="$PROJECT_DIR$/src/vendor/monolog/monolog" />
+      <path value="$PROJECT_DIR$/src/vendor/react/cache" />
+      <path value="$PROJECT_DIR$/src/vendor/react/stream" />
+      <path value="$PROJECT_DIR$/src/vendor/react/promise" />
+      <path value="$PROJECT_DIR$/src/vendor/ralouphie/getallheaders" />
+    </include_path>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 4
+}]]></component>
+  <component name="ProjectId" id="3IDnzf2xlQvltzIs42sV25Qo6Se" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Main" type="PHPUnitRunConfigurationType" factoryName="PHPUnit">
+      <TestRunner configuration_file="$PROJECT_DIR$/src/dev/tests/unit/phpunit.xml.dist" scope="XML" use_alternative_configuration_file="true" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-php-predefined-a98d8de5180a-9522f28f0b20-com.jetbrains.php.sharedIndexes-PS-262.9437.196" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="609fc8f3-f8f1-4325-a9a9-0fbe21453bac" name="Changes" comment="" />
+      <created>1787308272183</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1787308272183</updated>
+      <workItem from="1787308273322" duration="1454000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
